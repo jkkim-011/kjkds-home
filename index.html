@@ -111,7 +111,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:col
 .tags li{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;white-space:nowrap}
 @media (max-width:720px){.sub{grid-template-columns:1fr;padding-left:0}.tags{justify-content:flex-start}}
 @media (min-width:721px){
-.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#work > .wrap{max-width:none;padding-left:20px;padding-right:20px}
 .card{position:relative;gap:0}
 .card .sub{display:none}
 .card .meta{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:56px 20px 16px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.62));color:#fff;opacity:0;transition:opacity .3s;pointer-events:none}
