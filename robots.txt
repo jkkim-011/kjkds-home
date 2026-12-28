@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://jkkim-011.github.io/kjkds-home/sitemap.xml
